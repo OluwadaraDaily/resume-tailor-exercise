@@ -1,0 +1,34 @@
+ADEOLA BAMIDELE
+Lagos, Nigeria | adeola.b@example.com | github.com/adeolab
+
+SUMMARY
+Backend-leaning full stack developer with 4 years building web applications
+for fintech and logistics companies. Comfortable across Node, TypeScript and
+PostgreSQL.
+
+EXPERIENCE
+
+Software Engineer — PayRail (Feb 2023 - Present)
+- Built and maintained the merchant settlement service handling daily payout
+  batches for around 900 active merchants.
+- Migrated the reporting module from raw SQL to a query builder, cutting the
+  slowest report from 40 seconds to under 3.
+- Added structured logging and alerting across three services after a silent
+  failure went unnoticed for two days.
+- Mentored two junior engineers through their first quarter.
+
+Backend Developer — Trakka Logistics (Aug 2021 - Jan 2023)
+- Built the driver assignment API used by the dispatch dashboard.
+- Designed the PostgreSQL schema for trip history and wrote the migrations.
+- Integrated a third party mapping provider, including retry and fallback
+  handling when the provider rate limited us.
+
+Junior Developer — Freelance (Jan 2021 - Jul 2021)
+- Built small business websites and internal dashboards for four clients.
+
+SKILLS
+TypeScript, JavaScript, Node.js, Express, PostgreSQL, Redis, Docker, React,
+Git, REST APIs, Jest
+
+EDUCATION
+BSc Computer Science, University of Ilorin, 2020

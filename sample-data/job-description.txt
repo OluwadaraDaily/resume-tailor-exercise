@@ -1,0 +1,27 @@
+Senior Backend Engineer — Payments Platform
+Remote (EMEA)
+
+We are a payments infrastructure company processing cross-border transactions
+for businesses across Africa and Europe. We are looking for a senior backend
+engineer to join the payments core team.
+
+What you will do:
+- Design and build services that move money reliably at scale
+- Own the reliability of the payment orchestration layer, including retries,
+  idempotency and reconciliation
+- Work with PostgreSQL at scale: schema design, indexing, query performance
+- Improve observability across the platform so failures are caught before
+  customers report them
+- Integrate with banking partners and card networks, handling their failure
+  modes gracefully
+
+What we are looking for:
+- 4+ years building backend services in Node.js and TypeScript
+- Deep PostgreSQL experience, including performance tuning
+- Experience with distributed systems concerns: idempotency, retries,
+  eventual consistency
+- Track record of improving reliability in production systems
+- Experience mentoring other engineers
+- Bonus: fintech or payments background
+
+Tech stack: Node.js, TypeScript, NestJS, PostgreSQL, Redis, Docker, AWS
